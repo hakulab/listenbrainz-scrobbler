@@ -25,7 +25,8 @@ STATUS = 'status.json'
 NIX_STORE = Path('/nix/store')
 HOME_MANAGER_PROGRAM = 'lb-scrobbler'
 HOME_MANAGER_MODULE = (
-    'Home Manager module (homeModules.default, services.listenbrainz-scrobbler.enable)'
+    'Home Manager module '
+    '(homeManagerModules.default, services.listenbrainz-scrobbler.enable)'
 )
 
 

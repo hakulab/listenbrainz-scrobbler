@@ -13,7 +13,7 @@ Pushing a version tag runs the [Release workflow](.github/workflows/release.yml)
 Within a minor version, stable releases keep these compatible:
 
 - Subcommands, flags, and exit codes
-- The flake's `homeModules.default` output and the module's options
+- The flake's `homeManagerModules.default` output and the module's options
 - The LaunchAgent label, the state directory layout under `~/Library/Application Support/listenbrainz-scrobbler/`, and the Keychain service name
 - The PyPI package name and the `lb-scrobbler` entry point
 - The on-disk playback checkpoint and submission queue format

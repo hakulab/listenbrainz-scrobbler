@@ -73,7 +73,7 @@ Polling cannot distinguish a natural repeat from manually seeking from the very 
 Add a versioned flake input such as `github:hakulab/listenbrainz-scrobbler/v0.4.1`, then import the module in your Home Manager configuration:
 
 ```nix
-imports = [ inputs.listenbrainz-scrobbler.homeModules.default ];
+imports = [ inputs.listenbrainz-scrobbler.homeManagerModules.default ];
 services.listenbrainz-scrobbler.enable = true;
 ```
 
