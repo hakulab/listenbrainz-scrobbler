@@ -53,7 +53,7 @@ let
     home-manager.lib.homeManagerConfiguration {
       pkgs = hmPkgs;
       modules = [
-        self.homeModules.default
+        self.homeManagerModules.default
         {
           home = {
             username = "scrobbler-test";
@@ -71,7 +71,7 @@ let
   linuxAssertions =
     (lib.evalModules {
       modules = [
-        self.homeModules.default
+        self.homeManagerModules.default
         {
           options.assertions = lib.mkOption {
             type = lib.types.listOf lib.types.unspecified;
