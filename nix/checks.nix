@@ -58,7 +58,7 @@ let
           home = {
             username = "scrobbler-test";
             homeDirectory = if isDarwin then "/Users/scrobbler-test" else "/home/scrobbler-test";
-            stateVersion = "26.05";
+            stateVersion = "26.11";
           };
 
           services.listenbrainz-scrobbler.enable = enable;
