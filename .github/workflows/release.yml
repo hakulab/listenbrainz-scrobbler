@@ -45,7 +45,7 @@ jobs:
           fi
 
       - name: Wait for CI on the tagged commit
-        uses: hakulab/devkit/.github/actions/tagged-ci@v5
+        uses: hakulab/devkit/.github/actions/tagged-ci@v6
 
   publish:
     name: Publish GitHub Release
@@ -64,7 +64,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v5
+        uses: hakulab/devkit/.github/actions/setup-nix@v6
         with:
           cachix_auth_token: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
@@ -83,7 +83,7 @@ jobs:
           echo "sdist=$sdist" >> "$GITHUB_OUTPUT"
 
       - name: Publish release
-        uses: hakulab/devkit/.github/actions/publish-release@v5
+        uses: hakulab/devkit/.github/actions/publish-release@v6
         with:
           assets: |
             dist/${{ steps.assets.outputs.wheel }}
