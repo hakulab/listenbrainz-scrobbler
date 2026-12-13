@@ -57,6 +57,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -65,8 +66,6 @@ jobs:
 
       - name: Set up Nix
         uses: hakulab/devkit/.github/actions/setup-nix@v7
-        with:
-          cachix_auth_token: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
       - name: Build Python distributions
         run: nix develop --print-build-logs -c uv build
