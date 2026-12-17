@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-17
+
+### Breaking changes
+
+- _(nix)_ Export the Home Manager module as `homeManagerModules.default` and drop the `homeModules` output, so change the import to `inputs.listenbrainz-scrobbler.homeManagerModules.default` ([#40](https://github.com/hakulab/listenbrainz-scrobbler/pull/40))
+
+### Changed
+
+- _(flake)_ Update the flake's `nixpkgs` input to `nixos-26.11` and `home-manager` to `release-26.11` ([#48](https://github.com/hakulab/listenbrainz-scrobbler/pull/48))
+- _(flake)_ Switch the flake's binary cache in `nixConfig` to `cache.hakula.xyz` ([#57](https://github.com/hakulab/listenbrainz-scrobbler/pull/57))
+- _(package)_ Update package metadata and README links to the `hakulab/listenbrainz-scrobbler` repository ([#27](https://github.com/hakulab/listenbrainz-scrobbler/pull/27), [#31](https://github.com/hakulab/listenbrainz-scrobbler/pull/31))
+
+[0.5.0]: https://github.com/hakulab/listenbrainz-scrobbler/compare/v0.4.1...v0.5.0
+
 ## [0.4.1] - 2026-11-18
 
 ### Added
