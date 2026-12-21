@@ -18,15 +18,16 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: hakulab/devkit/.github/workflows/nix.yml@v11
+    uses: hakulab/devkit/.github/workflows/nix.yml@v12
     with:
       macos: always
+    secrets: inherit
 
   python:
     permissions:
       contents: read
       id-token: write
-    uses: hakulab/devkit/.github/workflows/python.yml@v11
+    uses: hakulab/devkit/.github/workflows/python.yml@v12
     with:
       macos: always
 
@@ -45,7 +46,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v11
+        uses: hakulab/devkit/.github/actions/setup-nix@v12
 
       - name: Build distributions
         run: nix develop --print-build-logs -c uv build
@@ -62,4 +63,4 @@ jobs:
 
     steps:
       - name: Check results
-        uses: hakulab/devkit/.github/actions/ci-result@v11
+        uses: hakulab/devkit/.github/actions/ci-result@v12
